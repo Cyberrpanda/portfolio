@@ -18,10 +18,10 @@ export default function HeroSection() {
               <span className="block text-blue-500">Balogun</span>
             </h1>
             <p className="text-2xl text-slate-300 mb-8 font-light">
-              IT Support & Operations Professional
+              Front‑end Developer
             </p>
             <p className="text-slate-400 mb-10 text-lg leading-relaxed">
-              I am a IT Support and IT Operations professional with hands-on experience providing end-user and technical support, troubleshooting Windows, hardware, software, network and peripheral issues, supporting Microsoft 365 and Outlook, and preparing devices for users. Experienced in Windows deployment, software installation and configuration, user account and login support, remote technical support, printer and scanner support, system recovery, and IT asset management. I also bring a Computer Science background and 3+ years of combined technical experience, including frontend development, with strong analytical problem-solving and debugging skills. Open to IT Support, Helpdesk, Desktop Support, Service Desk and broader Technical Support opportunities.
+              I am a highly skilled Front-End Developer specializing in building scalable, responsive web applications using React Js, TypeScript, and modern styling frameworks like Tailwind and SCSS. My technical foundation is built on deep proficiency in HTML, CSS, and JavaScript, with a strong emphasis on Responsive Web Design, seamless API Integration, and User Acceptance Testing (UAT) to ensure high-quality, user-centric products. I am adept at managing the development lifecycle through Version Control (Git) and possess robust data management capabilities using PostgreSQL and MySQL Workbench. What truly distinguishes my profile is a unique "systems-first" perspective gained from extensive IT Operations experience; I bring advanced Problem Solving and Debugging skills that extend beyond the browser into BIOS-level diagnostics, disk/file system recovery, and Windows boot loader restoration. This rare combination of front-end mastery and infrastructure depth—ranging from OS deployment and WMIC queries to resolving hardware failures like RAM and display faults—enables me to engineer stable, high-performance solutions with a comprehensive understanding of the entire technical stack.
             </p>
 
             {/* CTA Buttons – three buttons now */}
