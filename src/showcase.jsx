@@ -4,27 +4,27 @@ import React, { useState, useEffect } from "react";
 export default function Showcase() {
   const projects = [
     {
-      url: "https://medibridge-ty1l.onrender.com",
+      url: "https://react-full-site-medical-practice.cyberrpanda.workers.dev",
       image: "/medibridge.webp",
       alt: "Medibridge Project",
     },
     {
-      url: "https://tunken-project.onrender.com",
+      url: "https://tunken-elevators1.cyberrpanda.workers.dev",
       image: "/tunken.webp",
       alt: "Tunken Project",
     },
     {
-      url: "https://ventures-by8n.onrender.com",
+      url: "https://ventures.cyberrpanda.workers.dev",
       image: "/ventures.webp",
       alt: "Ventures Project",
     },
     {
-      url: "https://heavy-locomotive.onrender.com",
+      url: "https://heavy-locomotive.cyberrpanda.workers.dev",
       image: "/heavy.webp",
       alt: "Heavy Locomotive Project",
     },
     {
-      url: "https://thearchive-92w9.onrender.com",
+      url: "https://thearchive.cyberrpanda.workers.dev",
       image: "/thearchive.webp",
       alt: "The Archive Project",
     },
